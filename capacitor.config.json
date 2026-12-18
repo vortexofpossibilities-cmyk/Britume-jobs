@@ -1,0 +1,6 @@
+{
+  "appId": "com.britume.jobs",
+  "appName": "BRITUME Jobs",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
